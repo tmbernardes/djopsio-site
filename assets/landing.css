@@ -1,6 +1,6 @@
 
-.wrap{max-width:1280px}
-@media (min-width:900px){.wrap{padding-left:32px;padding-right:32px}}
+.wrap{max-width:var(--frame-max)}
+@media (min-width:900px){.wrap{padding-left:var(--frame-pad);padding-right:var(--frame-pad)}}
 .split{display:grid;grid-template-columns:minmax(0,1fr);gap:32px;align-items:start}
 @media (min-width:980px){
   .split{grid-template-columns:minmax(0,1fr) minmax(0,min(660px,58%));gap:48px}
@@ -223,6 +223,9 @@ a.mod:hover .go{color:var(--brand-300)}
 .lb-pick:empty{display:none}
 .lb-pick .gp-pick,.lb-pick .gp-pick select{width:100%}
 @media (prefers-reduced-motion:reduce){.lb-cues,.lb-chipcue{transition:none}}
+.usb-card{margin-top:28px;display:flex;flex-direction:column;align-items:flex-start;gap:12px;max-width:440px;padding:16px 20px;background:var(--card);border:1px solid var(--hairline);border-radius:var(--radius-card)}
+.usb-card .usb-line{margin:0;font-size:16px;line-height:1.4;font-weight:500;color:var(--text-strong)}
+.usb-card .btn{max-width:100%;white-space:normal;text-align:left;padding-top:8px;padding-bottom:8px}
 .pl-label{font-size:14px;font-weight:600;color:var(--text-strong)}
 .pl-verb{min-height:44px;padding:0 18px;font-size:15px}
 .pl-verb .pl-label{font:inherit;color:inherit}

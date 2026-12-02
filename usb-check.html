@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'; frame-src 'none'; object-src 'none'; worker-src 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Will your USB stick play on the CDJ? Free USB Check · DJOPS</title>
+<meta name="description" content="CDJ won't read your USB stick? Check its format, Rekordbox library and files against Pioneer DJ and Denon DJ players, in your browser. Nothing is uploaded.">
+<link rel="canonical" href="https://djopsio.com/usb-check.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DJOPS">
+<meta property="og:url" content="https://djopsio.com/usb-check.html">
+<meta property="og:title" content="Will your USB stick play on the CDJ?">
+<meta property="og:description" content="Check a stick's format, Rekordbox library and files against Pioneer DJ and Denon DJ players. Nothing is uploaded.">
+<meta property="og:image" content="https://djopsio.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://djopsio.com/og.png">
+<meta name="theme-color" content="#232323">
+<link rel="icon" href="assets/favicon.ico" sizes="32x32">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon-180.png">
+<link rel="stylesheet" href="style.css?v=v3m">
+<link rel="stylesheet" href="assets/usb-check/app.css">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="DJOPS home"><svg viewBox="0 0 1024 1024" aria-hidden="true"><rect width="1024" height="1024" rx="229.9" fill="#1C1C1C"/><rect x="89.5" y="252.3" width="131.7" height="519.4" rx="65.9" fill="#A6A6A6"/><rect x="292" y="89.5" width="131.7" height="845.1" rx="65.9" fill="#A6A6A6"/><rect x="494.6" y="187" width="131.7" height="650" rx="65.9" fill="#9EFF00"/><path d="M697.1 314.3 L934.4 512 L697.1 709.7 Z" fill="#9EFF00"/></svg>DJOPS</a>
+    <nav aria-label="Main">
+      <a class="lnk" href="./#library">Library</a>
+      <a class="lnk" href="./#plan">Plan</a>
+      <a class="lnk" href="./#receipt">Produce</a>
+      <a class="lnk" href="./#week">Grow</a>
+      <a class="lnk" href="guides.html">Guides</a>
+      <a class="lnk" href="faq.html">FAQ</a>
+      <a class="lnk" href="usb-check.html" aria-current="page">USB Check</a>
+      <a class="btn btn-primary" href="https://tally.so/r/rj7RAX">Request beta access</a>
+    </nav>
+  </div>
+</header>
+<div class="wrap">
+
+<main>
+<div id="check"><section class="usbcheck"><header class="usbcheck-header"><h1 class="usbcheck-title" id="usbcheck-top" tabindex="-1">Will your USB stick play on the CDJ?</h1><p class="usbcheck-lead">Check it before the gig. USB Check shows which Pioneer DJ and Denon DJ players will read your stick. When one won&#39;t, you get the cause and the fix. Nothing is uploaded.</p></header><noscript><p class="usbcheck-noscript">Turn on JavaScript to check a stick. The check runs inside this tab.</p></noscript><div class="usbcheck-reserve" aria-hidden="true"></div></section></div>
+
+<section class="seo" id="how" aria-labelledby="how-h">
+<h2 id="how-h">How it works</h2>
+<ol class="seo-steps">
+<li><strong>Drag in your stick.</strong> Plug it into your computer and drag it onto the box above.</li>
+<li><strong>Fill in what a page can't see.</strong> If the answer needs the format, the page shows where to find it.</li>
+<li><strong>Fix what won't read.</strong> Each problem comes with its fix: reformat, export again or convert files.</li>
+</ol>
+<p class="seo-note">Nothing is uploaded. Your stick is read inside this browser tab. Only a small part of each audio file is read.</p>
+</section>
+
+<section class="seo" id="questions" aria-labelledby="questions-h">
+<h2 id="questions-h">Why a stick won't play</h2>
+
+<article class="fq-q" id="wont-read">
+<h3>Why won't the CDJ read my USB stick?</h3>
+<p>Players read fewer formats than computers do. A stick that works on your laptop can still fail at the club. The usual causes:</p>
+<ul>
+<li>exFAT, or a Mac's GPT partition map. Players like the <span data-claim="each fs.exFAT=no map.GPT=no">CDJ-2000NXS2 and XDJ-700</span> read neither. A DJ reports a <span data-claim="report map.GPT=no note.map.GPT~Format_Disk">CDJ-2000NXS2</span> asking to "Format Disk" for a GPT stick.</li>
+<li>NTFS. <span data-claim="family fs.NTFS!=yes all">No player we list is known to read it</span>.</li>
+<li>No Rekordbox library that the player reads.</li>
+<li>A track format it can't play, like FLAC on an <span data-claim="file flac">XDJ-700</span>.</li>
+</ul>
+<p>USB Check finds which one, player by player.</p>
+<p class="seo-go"><a href="#check">Check your stick</a></p>
+</article>
+
+<article class="fq-q" id="format">
+<h3>How do I format a USB stick for CDJs and Rekordbox?</h3>
+<p>Use FAT32 on one MBR partition. It's the format <span data-claim="most target">most players</span> read. Formatting erases the stick. Your tracks stay in Rekordbox: export them again afterwards.</p>
+<p>On a Mac, in Disk Utility:</p>
+<ol>
+<li>Choose View → Show All Devices.</li>
+<li>Select the stick's top line, the one with its model name.</li>
+<li>Press Erase. Set Format to MS-DOS (FAT) and Scheme to Master Boot Record.</li>
+<li>Export your playlists to the stick again from rekordbox 7.2.11 or later.</li>
+</ol>
+<p>On Windows, format it as one MBR partition in FAT32 too. FAT32 holds no file over 4 GB. A music track is far under that.</p>
+<p class="seo-go"><a href="#check">Check your stick</a></p>
+</article>
+
+<article class="fq-q" id="exfat">
+<h3>Can a CDJ read exFAT?</h3>
+<p>Only the newer ones. The <span data-claim="exactly fs.exFAT=yes pioneer">CDJ-3000X, CDJ-1500X, OPUS-QUAD, XDJ-AZ, OMNIS-DUO and XDJ-AN</span> read it. So do <span data-claim="family fs.exFAT=yes denon">Engine DJ players (Denon DJ, Numark, RANE)</span>. On the <span data-claim="exactly fs.exFAT=maybe pioneer">CDJ-3000, XDJ-XZ and XDJ-RX3</span>, AlphaTheta's own sources disagree. <span data-claim="others fs.exFAT=no pioneer">No other Pioneer player we list</span> reads it. For those, or when in doubt, use FAT32.</p>
+<p class="seo-go"><a href="#check">Check your stick</a></p>
+</article>
+
+<article class="fq-q" id="not-showing">
+<h3>Why doesn't my Rekordbox export show on the CDJ?</h3>
+<p>Rekordbox can write two libraries to a stick. Players read different ones. The <span data-claim="exactly lib.onelibrary=yes pioneer">CDJ-3000X, CDJ-1500X, OPUS-QUAD, XDJ-AZ, OMNIS-DUO and XDJ-AN</span> read the OneLibrary. <span data-claim="others lib.device_library=yes pioneer">Every other Pioneer player we list</span> reads the Device Library.</p>
+<p>Export again with rekordbox 7.2.11 or later. That version writes both libraries: the Device Library and the OneLibrary.</p>
+<p class="seo-go"><a href="#check">Check your stick</a></p>
+</article>
+
+<article class="fq-q" id="unsupported">
+<h3>Why does the CDJ say a track is an unsupported file?</h3>
+<p>The player can't play that file's format or settings. Many Pioneer players show it as error <span data-claim="declared e8305">E-8305</span>. Players like the <span data-claim="each audio.flac=false; file flac">XDJ-700</span> play no FLAC. Players like the <span data-claim="each audio.alac=false audio.max_sample_rate=48000; file alac">XDJ-700, XDJ-XZ and XDJ-RX3</span> play no ALAC. They also stop at 48 kHz, so <span data-claim="file rate96 severity=warn ids=xdj700,xz,rx3">a 96 kHz file may not load</span>.</p>
+<p>USB Check reads each file's header. It names the tracks to convert, and to what.</p>
+<p class="seo-go"><a href="#check">Check your stick</a></p>
+</article>
+
+<article class="fq-q" id="ssd">
+<h3>Why won't the CDJ see my SSD or hard drive?</h3>
+<p>Portable SSDs and hard drives can draw more power than the port gives. The <span data-claim="port all">CDJ-2000, CDJ-850, CDJ-350, XDJ-R1 and XDJ-AERO</span> list ports of 500 mA or less. A flash stick draws little power. Plug it straight in: <span data-claim="declared hubs">AlphaTheta's manuals rule out USB hubs</span>. The check asks what kind of drive it is. It names the players at risk.</p>
+<p class="seo-go"><a href="#check">Check your stick</a></p>
+</article>
+
+<article class="fq-q" id="size">
+<h3>Is there a size limit for a CDJ stick?</h3>
+<p><span data-claim="no-size-limit">None of the players we list has a size limit on record</span>. FAT32 still caps each file at 4 GB. On a drive over 2 TB, <span data-claim="some note.size.max_capacity~MBR note.size.max_capacity~2_TB">an MBR partition stops at 2 TB</span>. A portable drive can also draw too much power.</p>
+<p class="seo-go"><a href="#check">Check your stick</a></p>
+</article>
+
+<article class="fq-q" id="denon">
+<h3>Will a Rekordbox stick play on Denon players?</h3>
+<p>Yes, if the format suits. <span data-claim="family fs.FAT32=yes fs.exFAT=yes denon">Engine DJ players (Denon DJ, Numark, RANE) read FAT32 and exFAT</span>. <span data-claim="family lib.device_library=yes note.lib.device_library~import denon">They import the Rekordbox Device Library</span> from the stick. For <span data-claim="family target denon; most target pioneer">a stick Pioneer and Engine players read</span>, use FAT32 on one MBR partition. Then export from rekordbox 7.2.11 or later, which writes both libraries.</p>
+<p class="seo-go"><a href="#check">Check your stick</a></p>
+</article>
+</section>
+
+<section class="seo" id="from-djops" aria-labelledby="from-djops-h">
+<h2 id="from-djops-h">Made by DJOPS</h2>
+<p>USB Check is free. It comes from DJOPS, a Mac app for DJs. More answers in the <a href="faq.html">FAQ</a> and the <a href="guides.html">guides</a>.</p>
+<div class="seo-cta">
+<a class="btn btn-primary" href="https://tally.so/r/rj7RAX" target="_blank" rel="noopener noreferrer">Request beta access<span class="sr-only"> (Opens in a new tab)</span></a>
+<a class="btn btn-secondary" href="./" target="_blank" rel="noopener noreferrer">See what DJOPS does <span class="arr" aria-hidden="true">→</span><span class="sr-only"> (Opens in a new tab)</span></a>
+</div>
+<p class="cta-note">Free during the beta. We send the Mac app to a few DJs at a time.</p>
+</section>
+</main>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div class="row">
+      <a class="brand" href="./" aria-label="DJOPS home"><svg viewBox="0 0 1024 1024" aria-hidden="true"><rect width="1024" height="1024" rx="229.9" fill="#1C1C1C"/><rect x="89.5" y="252.3" width="131.7" height="519.4" rx="65.9" fill="#A6A6A6"/><rect x="292" y="89.5" width="131.7" height="845.1" rx="65.9" fill="#A6A6A6"/><rect x="494.6" y="187" width="131.7" height="650" rx="65.9" fill="#9EFF00"/><path d="M697.1 314.3 L934.4 512 L697.1 709.7 Z" fill="#9EFF00"/></svg>DJOPS</a>
+      <div class="links">
+        <a href="https://www.instagram.com/djops.io/">Instagram</a>
+        <a href="https://www.youtube.com/@DJopsIO">YouTube</a>
+        <a href="faq.html">FAQ</a>
+        <a href="usb-check.html">USB Check</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="mailto:hello@djopsio.com">hello@djopsio.com</a>
+      </div>
+    </div>
+    <p class="fine">DJOPS · Made by DJs in Montréal, Los Angeles and Brazil. Rekordbox is a trademark of AlphaTheta Corporation. Spotify, Beatport, Ableton, YouTube, SoundCloud, Instagram, TikTok, Insta360, Google Drive, Google Gemini, Anthropic, Claude, OpenAI, LM Studio and Cloudflare are trademarks of their owners. DJOPS is not affiliated with or endorsed by any of them.</p>
+  </div>
+</footer>
+<script type="module" src="assets/usb-check/app.js"></script>
+</body>
+</html>
